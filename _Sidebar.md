@@ -1,0 +1,1 @@
+1. [Major of CS](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/Major-of-CS)
