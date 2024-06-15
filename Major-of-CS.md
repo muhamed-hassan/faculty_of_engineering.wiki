@@ -30,7 +30,7 @@
 * [Software testing](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/Software-testing-theories)
   - To work as:
     - [(Junior | Senior) Tester [QA]](https://github.com/muhamed-hassan/safe_planet/wiki/Testing-notes-(QA-Tester))
-* [System analysis](https://github.com/muhamed-hassan/safe_planet/wiki/System-analysis-theories)
+* [System analysis](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/System-analysis-theories)
   - To work as:
     - [Business Analyst](https://en.wikipedia.org/wiki/Business_analyst)
 * [User interface design](https://github.com/muhamed-hassan/safe_planet/wiki/User-interface-design-theories)
