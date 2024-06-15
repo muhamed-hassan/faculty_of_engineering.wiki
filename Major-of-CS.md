@@ -13,7 +13,7 @@
 * [JavaScript web-frontend development](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/JavaScript-web-frontend-development-theories)
   - To work as:
     - [(Junior | Senior) JavaScript Developer [Web-Frontend]](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-and-Ethical-Development-Specialization)
-* [Java mobile-frontend development](https://github.com/muhamed-hassan/safe_planet/wiki/Java-mobile-frontend-development-theories)
+* [Java mobile-frontend development](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/Java-mobile-frontend-development-theories)
   - To work as:
     - [(Junior | Senior) Java Developer [Mobile-Frontend]](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-and-Ethical-Development-Specialization)
 * [C# backend development](https://github.com/muhamed-hassan/safe_planet/wiki/C%23-backend-development-theories)
