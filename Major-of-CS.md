@@ -33,7 +33,7 @@
 * [System analysis](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/System-analysis-theories)
   - To work as:
     - [Business Analyst](https://en.wikipedia.org/wiki/Business_analyst)
-* [User interface design](https://github.com/muhamed-hassan/safe_planet/wiki/User-interface-design-theories)
+* [User interface design](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/User-interface-design-theories)
   - To work as:
     - [UI/UX Designer](https://en.wikipedia.org/wiki/User_experience_design)
 * [C++ hardware development](https://github.com/muhamed-hassan/safe_planet/wiki/C-plus-plus-hardware-development-theories)
