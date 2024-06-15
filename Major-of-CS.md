@@ -6,7 +6,7 @@
 
 ## [Minor](https://en.wikipedia.org/wiki/Academic_minor):
 
-* [Java backend development](https://github.com/muhamed-hassan/safe_planet/wiki/Java-backend-development-theories)
+* [Java backend development](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/Java-backend-development-theories)
   - To work as:
     - [(Junior | Senior) Java Developer [Backend]](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-and-Ethical-Development-Specialization)
     - [Java Architect](https://github.com/muhamed-hassan/safe_planet/wiki/Architectural-Components)
