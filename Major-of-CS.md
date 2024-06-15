@@ -16,7 +16,7 @@
 * [Java mobile-frontend development](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/Java-mobile-frontend-development-theories)
   - To work as:
     - [(Junior | Senior) Java Developer [Mobile-Frontend]](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-and-Ethical-Development-Specialization)
-* [C# backend development](https://github.com/muhamed-hassan/safe_planet/wiki/C%23-backend-development-theories)
+* [C# backend development](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/C%23-backend-development-theories)
   - Check [preparation of Junior C# Developer [Backend]](https://github.com/muhamed-hassan/c-sharp-dev-foundation) for more details
   - [Type of organizations](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Extras) where you can add REAL-VALUE
 * [Linux-server system administration](https://github.com/muhamed-hassan/safe_planet/wiki/Linux-server-system-administration-theories)
