@@ -1,10 +1,10 @@
-### [Major](https://en.wikipedia.org/wiki/Academic_major):
+## [Major](https://en.wikipedia.org/wiki/Academic_major):
 
 [Computer Science](https://en.wikipedia.org/wiki/Computer_science)
 
 ***
 
-### [Minor](https://en.wikipedia.org/wiki/Academic_minor):
+## [Minor](https://en.wikipedia.org/wiki/Academic_minor):
 
 * [Java backend development](https://github.com/muhamed-hassan/safe_planet/wiki/Java-backend-development-theories)
   - To work as:
