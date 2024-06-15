@@ -42,3 +42,10 @@
 * [Network engineering](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/Network-engineering-theories)
   - To work as:
     - [(Junior | Senior) Network Engineer](https://github.com/muhamed-hassan/internal-it-unit/wiki#required-titles)
+
+***
+***
+***
+***
+
+![d9dtuq4-e125fbc9-f0e9-498b-a9ce-b46676951439](https://github.com/muhamed-hassan/faculty_of_engineering/assets/17825804/f06b2296-f3a2-487e-8116-c822ee5545fd)
