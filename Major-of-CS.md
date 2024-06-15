@@ -19,7 +19,7 @@
 * [C# backend development](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/C%23-backend-development-theories)
   - Check [preparation of Junior C# Developer [Backend]](https://github.com/muhamed-hassan/c-sharp-dev-foundation) for more details
   - [Type of organizations](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Extras) where you can add REAL-VALUE
-* [Linux-server system administration](https://github.com/muhamed-hassan/safe_planet/wiki/Linux-server-system-administration-theories)
+* [Linux-server system administration](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/Linux-server-system-administration-theories)
   - To work as:
     - [(Junior | Senior) System Admin [Linux Based]](https://github.com/muhamed-hassan/safe_planet/wiki/System-Administration)
     - [(Junior | Senior) DevOps Engineer [Linux Based]](https://github.com/muhamed-hassan/safe_planet/wiki/Software-Deployment)
