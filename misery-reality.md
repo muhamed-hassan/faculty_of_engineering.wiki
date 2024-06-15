@@ -1,4 +1,4 @@
-### [FYA](https://en.wiktionary.org/wiki/FYA):
+# [FYA](https://en.wiktionary.org/wiki/FYA):
 
 There is no shitty graduation projects.
 
