@@ -23,7 +23,7 @@
   - To work as:
     - [(Junior | Senior) System Admin [Linux Based]](https://github.com/muhamed-hassan/safe_planet/wiki/System-Administration)
     - [(Junior | Senior) DevOps Engineer [Linux Based]](https://github.com/muhamed-hassan/safe_planet/wiki/Software-Deployment)
-* [Windows-server system administration](https://github.com/muhamed-hassan/safe_planet/wiki/Windows-server-system-administration-theories)
+* [Windows-server system administration](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/Windows-server-system-administration-theories)
   - To work as:
     - [(Junior | Senior) System Admin (windows based)](https://github.com/muhamed-hassan/internal-it-unit/wiki#required-titles) in IT department
     - [(Junior | Senior) System Admin (windows based)](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Extras) in software development department
