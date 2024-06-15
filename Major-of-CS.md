@@ -36,7 +36,7 @@
 * [User interface design](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/User-interface-design-theories)
   - To work as:
     - [UI/UX Designer](https://en.wikipedia.org/wiki/User_experience_design)
-* [C++ hardware development](https://github.com/muhamed-hassan/safe_planet/wiki/C-plus-plus-hardware-development-theories)
+* [C++ hardware development](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/C-plus-plus-hardware-development-theories)
   - Check [preparation of Junior C++ Developer](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation) for more details
   - [Type of organizations](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Extras-1) where you can add REAL-VALUE
 * [Network engineering](https://github.com/muhamed-hassan/safe_planet/wiki/Network-engineering-theories)
