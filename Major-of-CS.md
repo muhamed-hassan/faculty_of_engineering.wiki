@@ -1,3 +1,8 @@
+![anonymous-2560x1440-13656](https://github.com/user-attachments/assets/43d8f21b-d41c-4168-aa4f-10dbd0797492)
+
+***
+***
+
 ## [Major](https://en.wikipedia.org/wiki/Academic_major):
 
 [Computer Science](https://en.wikipedia.org/wiki/Computer_science)
