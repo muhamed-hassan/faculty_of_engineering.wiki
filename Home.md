@@ -46,3 +46,7 @@ v
       - building internal systems to employees
     - programming hardware effectively
     - effective IT departments to support organizations in their daily work
+
+***
+
+![Types-of-Engineering-Degrees](https://github.com/muhamed-hassan/safe_planet/assets/17825804/ec47e95c-4abf-4a63-8bd5-6ac0eb911c92)
