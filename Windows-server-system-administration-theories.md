@@ -19,4 +19,6 @@ Windows OS
 [Information Privacy](https://en.wikipedia.org/wiki/Information_privacy)
 * [Confidentiality](https://en.wikipedia.org/wiki/Confidentiality)
 
+System administration from Windows-OS POV
+
 [Software deployment from Windows-OS POV](https://en.wikipedia.org/wiki/Software_deployment)
