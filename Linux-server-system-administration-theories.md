@@ -18,4 +18,6 @@
 [Information Privacy](https://en.wikipedia.org/wiki/Information_privacy)
 * [Confidentiality](https://en.wikipedia.org/wiki/Confidentiality)
 
+[System Administration](https://github.com/muhamed-hassan/safe_planet/wiki/System-Administration)
+
 [Software Deployment](https://en.wikipedia.org/wiki/Software_deployment)
