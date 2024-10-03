@@ -9,6 +9,16 @@
 
 # Sample of their work ethics that came from their homes:
 
+![8P8A2894](https://github.com/user-attachments/assets/569258e3-78c4-4293-a16c-573e03dddd83)
+
+![CC-NYE-Ball-Party-34-of-46-1024x768](https://github.com/user-attachments/assets/22084fff-62b7-4792-a0fc-373091bd27b5)
+
+![preview](https://github.com/user-attachments/assets/d35b4d74-4aa2-47b0-9159-f2dc059be6d5)
+
+![20](https://github.com/user-attachments/assets/a58da073-b27d-4d29-afe6-6abcbde4eb07)
+
+![064](https://github.com/user-attachments/assets/3c09889b-d7fe-494a-b3e4-b84035766453)
+
 ![di2c3l9-602788ed-e775-43d3-abdf-477e8d490149](https://github.com/user-attachments/assets/6c5e7fb2-45d9-4a5a-b9d1-6ca061a2c5b3)
 
 ![kayla-kayden-seth-gamble-1](https://github.com/user-attachments/assets/8fc85b52-da86-45d4-8b01-e5eb740f6241)
