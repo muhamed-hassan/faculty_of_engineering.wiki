@@ -9,6 +9,8 @@
 
 # Sample of their work ethics that came from their homes:
 
+![header3](https://github.com/user-attachments/assets/228b5555-e905-4774-8a80-41f4a86e4a07)
+
 ![8P8A2894](https://github.com/user-attachments/assets/569258e3-78c4-4293-a16c-573e03dddd83)
 
 ![CC-NYE-Ball-Party-34-of-46-1024x768](https://github.com/user-attachments/assets/22084fff-62b7-4792-a0fc-373091bd27b5)
