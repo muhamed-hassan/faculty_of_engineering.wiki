@@ -74,3 +74,12 @@
 ![dhdn6v4-ba7e5c92-3218-4002-b438-783f9c554632](https://github.com/user-attachments/assets/b62bbab8-5d9d-49a4-a326-91af23c93326)
 
 ![di2c3j8-5ee5cfa3-8361-4261-b57a-2b28905935d4](https://github.com/user-attachments/assets/e57c285d-de86-4e3f-91b1-1e03a41bd9c9)
+
+***
+***
+
+# [Who takes nobel prizes, What the fuck they did for the society, do they actually work in a legal manner, do they have registration papers ???!](https://en.wikipedia.org/wiki/List_of_Nobel_laureates_by_country)
+
+![nobel](https://github.com/user-attachments/assets/c0ac3b6f-909f-42ad-9fee-420ad95571a6)
+
+![nobel-prize-winner-from-india-includes-people-of-918293](https://github.com/user-attachments/assets/f192a8d7-2584-46a0-88c9-f53bbce3309c)
