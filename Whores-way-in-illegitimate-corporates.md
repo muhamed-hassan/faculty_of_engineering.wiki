@@ -95,3 +95,17 @@
 ![nobel-prize-winner-from-india-includes-people-of-918293](https://github.com/user-attachments/assets/f192a8d7-2584-46a0-88c9-f53bbce3309c)
 
 ![e224cadf-65e1-49ec-bf52-4fc59c2ac376](https://github.com/user-attachments/assets/3a03d7c6-7769-4ce1-a09a-0c823ec80a26)
+
+![11-sacred-animals-in-hinduism-and-their-religious-importance](https://github.com/user-attachments/assets/d4096146-0a27-434a-9157-becaf31d52b2)
+
+![Garuda_by_Hyougushi_in_Delhi](https://github.com/user-attachments/assets/0a7a8b37-e0cc-4a08-ae0a-68fe191cda7a)
+
+![il_fullxfull 5425897385_lnqc](https://github.com/user-attachments/assets/b3348432-b98c-4de7-87c2-64cf4f649545)
+
+![s-l1200](https://github.com/user-attachments/assets/01c33800-2092-4670-ada4-810d01e29fb5)
+
+![1-Painted-Wood-Ganesh-On-Rat-Statue](https://github.com/user-attachments/assets/fec315b8-dfdd-4083-a99f-f215923d0522)
+
+![71JvYaspYqL](https://github.com/user-attachments/assets/9749ccad-83f0-4501-8409-0aec63d6b873)
+
+![81BHJNJKluL](https://github.com/user-attachments/assets/c1fc52d7-5ee6-4c87-9e28-0dc57cdd4223)
