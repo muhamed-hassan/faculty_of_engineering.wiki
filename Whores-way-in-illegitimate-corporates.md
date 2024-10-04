@@ -4,6 +4,8 @@
 
 ![datastructures-and-algorithms_page-0001](https://github.com/user-attachments/assets/7f7c69d3-7f4b-4256-99b9-e1932df9abac)
 
+![Programmer-roadmap](https://github.com/user-attachments/assets/9c947a15-058b-4f7a-8d46-1492aa80c123)
+
 ***
 ***
 
