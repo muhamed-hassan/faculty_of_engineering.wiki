@@ -6,6 +6,18 @@
 
 ![Programmer-roadmap](https://github.com/user-attachments/assets/9c947a15-058b-4f7a-8d46-1492aa80c123)
 
+![Programmer-Job-Without-Degree-](https://github.com/user-attachments/assets/b601875e-08c5-4827-b4d7-868d738eb7c1)
+
+![1_He2SfZCbcY2IpdPI5KjJfg](https://github.com/user-attachments/assets/41f410cf-cf85-493c-95d0-99bfbcf21f17)
+
+![how-to-become-a-software-engineer](https://github.com/user-attachments/assets/c6578dea-b71d-422b-ac41-c8f9d12be0a8)
+
+![og-no-cs-degree-required](https://github.com/user-attachments/assets/2781b421-bdf2-4476-8c85-6357ec31ca30)
+
+![bootcamp-instructor-e1707652337958](https://github.com/user-attachments/assets/cb171672-a2f8-49ef-be40-ae430def5e4f)
+
+![257051_standard_t1100](https://github.com/user-attachments/assets/5f6a2cff-9811-47c8-b47c-f0a38dcc85d3)
+
 ***
 ***
 
