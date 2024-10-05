@@ -28,8 +28,6 @@
 
 ![_Summer Camp Flyer](https://github.com/user-attachments/assets/5fb978ac-425a-4ea8-b026-49ee771487f4)
 
-![0f5493192314025289c356701ee3b2ca](https://github.com/user-attachments/assets/ab495d27-a021-46f9-aa07-62f273c00c9f)
-
 ![63d1a27c7da1f291e1f7d26e_0127_Stem-for-Kids_Blog_Hero_01](https://github.com/user-attachments/assets/add4a13d-e949-48ee-b271-4f6779f8501e)
 
 ![Coding-class-3-1](https://github.com/user-attachments/assets/f9abd015-ec4e-40e7-a86c-fb5e194465a7)
@@ -45,8 +43,6 @@
 ![robotics-computerxplorers-activities](https://github.com/user-attachments/assets/7b34b1ff-9cca-4ebe-8c56-d76eb5714a2f)
 
 ![STEM-Careers-Feature](https://github.com/user-attachments/assets/6634de57-ac6e-493d-92fb-789171493c01)
-
-![STEMeducation](https://github.com/user-attachments/assets/96a7caa8-bfeb-4f85-9304-ff2e3d288639)
 
 ![students](https://github.com/user-attachments/assets/1146b09c-e889-4bdb-98ba-922f3f0c6609)
 
