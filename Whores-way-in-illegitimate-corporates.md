@@ -48,6 +48,18 @@
 
 ![whatsapp-image-2022-01-04-at-24042-pm](https://github.com/user-attachments/assets/a4b9f177-8766-402c-aa25-f7dc21fa3b04)
 
+![Women in Tech Quotes - Anna Radulovski](https://github.com/user-attachments/assets/ec574600-e56b-4f05-8536-2caee7d0920b)
+
+![3gVcFbDGnEKtxi5Enc-1Cw](https://github.com/user-attachments/assets/3e798a61-c9b5-4c6a-bbf3-9cff0c40e05c)
+
+![1671603897067](https://github.com/user-attachments/assets/bca9c95b-3c8f-46b4-b1bf-2f73c185654e)
+
+![1711730818575](https://github.com/user-attachments/assets/6fc4d396-f44f-4cea-8f0f-8c1226be723f)
+
+![womenintech-global-awards-20022](https://github.com/user-attachments/assets/82abc616-777f-46e5-bf06-731c760d9424)
+
+![women-In-tech-new](https://github.com/user-attachments/assets/772761e5-7e09-4b8d-b8bc-434b5a96ab23)
+
 ***
 ***
 
