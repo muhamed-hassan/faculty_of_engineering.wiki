@@ -78,6 +78,10 @@
 
 ![shutterstock_765052840-scaled](https://github.com/user-attachments/assets/5c89340d-ec87-4d2e-bf15-f36d55ee2162)
 
+![6242db9bce8def5121557403_Get your Correct Splits by Cult fit](https://github.com/user-attachments/assets/6c052eac-72cd-4d09-86e4-81b9ce1a40a6)
+
+![Female_Splits_1296x728-header-1296x728](https://github.com/user-attachments/assets/2790172b-cf46-4701-9b99-56bc4d5a2bd7)
+
 ***
 ***
 
