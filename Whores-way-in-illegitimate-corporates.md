@@ -1,4 +1,4 @@
-# Illegitimate corporates ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌ => `center of the universe`
+# Illegitimate corporates ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌ => `center of the universe` محور الكون
 
 ![computer-science_page-0001](https://github.com/user-attachments/assets/bad34a2d-727a-4906-a424-2bd1d7d287a5)
 
