@@ -176,6 +176,10 @@
 
 # [Who takes nobel prizes, What the fuck they did for the society, do they actually work in a legal manner, do they have registration papers ???!](https://en.wikipedia.org/wiki/List_of_Nobel_laureates_by_country)
 
+![giphy-1](https://github.com/user-attachments/assets/bcc73bf1-94d5-4e47-a5bf-4452921dcef0)
+
+![giphy-2](https://github.com/user-attachments/assets/a207e07e-86e9-4b71-9d5a-60aaab45fdfe)
+
 ![nobel](https://github.com/user-attachments/assets/c0ac3b6f-909f-42ad-9fee-420ad95571a6)
 
 ![nobel-prize-winner-from-india-includes-people-of-918293](https://github.com/user-attachments/assets/f192a8d7-2584-46a0-88c9-f53bbce3309c)
