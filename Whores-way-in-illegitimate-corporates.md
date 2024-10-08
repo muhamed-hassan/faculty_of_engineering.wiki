@@ -96,6 +96,8 @@
 
 ![pride-team](https://github.com/user-attachments/assets/43e70835-9807-4c0c-90e5-bfa7d3eb1f51)
 
+![image9-92b6cfa50e5e96b44eb33723d9d10ff06c45290e06ba38458383b290a9d3a744](https://github.com/user-attachments/assets/4cb0867d-6430-40cd-a2ba-8b2acece6dec)
+
 ***
 ***
 
