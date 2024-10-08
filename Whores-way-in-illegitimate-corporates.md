@@ -88,6 +88,14 @@
 
 ![plushie_plush_toy_cat_bear_rab_1700895278_45bb6650_progressive](https://github.com/user-attachments/assets/3dc262b4-9800-4d22-ae44-7c949c22e89b)
 
+![ab_meta_lgbtqia_in_tech_pt](https://github.com/user-attachments/assets/6640c5ce-d64a-434b-935c-01fd3f19f1aa)
+
+![lgbtqia-graphic v2-1200x816](https://github.com/user-attachments/assets/93a7d6fe-1c24-4798-9f70-d65ec64e953d)
+
+![lgbtq-rights1656322730](https://github.com/user-attachments/assets/db1631db-2f7b-446b-953b-c5705f5b650d)
+
+![pride-team](https://github.com/user-attachments/assets/43e70835-9807-4c0c-90e5-bfa7d3eb1f51)
+
 ***
 ***
 
