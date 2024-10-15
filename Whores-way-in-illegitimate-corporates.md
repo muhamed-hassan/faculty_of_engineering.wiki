@@ -1,4 +1,4 @@
-# [Illegitimate corporates](https://www.youtube.com/watch?v=dX_sHzGxB-U) ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌ => `center of the universe` محور الكون
+# [Illegitimate corporates](https://www.youtube.com/watch?v=dX_sHzGxB-U) ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌ => [`center of the universe` محور الكون](https://youtu.be/-_yAuBqFzmQ)
 
 ![computer-science_page-0001](https://github.com/user-attachments/assets/bad34a2d-727a-4906-a424-2bd1d7d287a5)
 
