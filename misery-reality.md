@@ -1,6 +1,6 @@
 # [FYA](https://en.wiktionary.org/wiki/FYA):
 
-There is no need for shitty graduation projects.
+There is no ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌ need for [shitty graduation projects](https://youtu.be/ZLeqAF3ec5c).
 
 Just realistic lab-exercises are enough to get hands-on-experience along the time to avoid wasting time and filling brains with [porn content](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/make-up-is-a-dirt-to-the-face).
 
