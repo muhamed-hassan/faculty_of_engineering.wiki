@@ -217,3 +217,8 @@
 ![female_buddhist_monk_by_redneckokie_dggers3-fullview](https://github.com/user-attachments/assets/cb32bfd9-303e-4e66-abc3-bc8a928c465e)
 
 ![SEI_190562077](https://github.com/user-attachments/assets/f95cab75-9183-4a24-9515-8b2a7604879e)
+
+***
+***
+
+# ![Diversity and inclusion:](https://en.wikipedia.org/wiki/Diversity,_equity,_and_inclusion)
