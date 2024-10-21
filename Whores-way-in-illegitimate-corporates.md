@@ -221,6 +221,6 @@
 ***
 ***
 
-# ![Diversity and inclusion:](https://en.wikipedia.org/wiki/Diversity,_equity,_and_inclusion)
+# [Diversity and inclusion:](https://en.wikipedia.org/wiki/Diversity,_equity,_and_inclusion)
 
 ![aluate-Your-Teaching-for-Diversity-and-Inclusion_web-1024x881](https://github.com/user-attachments/assets/46a9d8bb-fdd7-4d74-8da5-ba1bcff81c15)
