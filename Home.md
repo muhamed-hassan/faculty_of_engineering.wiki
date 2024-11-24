@@ -47,6 +47,8 @@ v
     - programming hardware effectively
     - effective IT departments to support organizations in their daily work
 
+![giphy-1](https://github.com/user-attachments/assets/7d5c61f4-81b5-4d64-96c3-a3f4fe73efd2)
+
 ***
 
 ![Types-of-Engineering-Degrees](https://github.com/muhamed-hassan/safe_planet/assets/17825804/ec47e95c-4abf-4a63-8bd5-6ac0eb911c92)
