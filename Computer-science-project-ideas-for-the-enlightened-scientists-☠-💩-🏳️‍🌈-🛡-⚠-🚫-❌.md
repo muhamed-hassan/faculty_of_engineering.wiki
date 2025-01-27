@@ -1,3 +1,5 @@
+![giphyx](https://github.com/user-attachments/assets/1a1e0a05-e94b-4281-aa92-df59e2f8ccce)
+
 **1. E-commerce platform:** With the rise of the digital marketplace, there is competition among businesses to offer an easy-to-use platform and user interface. Businesses today prioritize user experience, customer security, engagement, performance, etc. Building an e-commerce platform therefore demands proficiency in the complex interplay of the user-user interface and the development of secure product information storage, data encryption for secure payment, customer data, order details, etc. 
 
 You can work on a project that focuses on the authentication system and providing security to the e-platform. which is in great demand in the industry. 
