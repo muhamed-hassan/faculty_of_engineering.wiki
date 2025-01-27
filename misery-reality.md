@@ -6,6 +6,8 @@ There is no ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌ need for [shitty graduatio
 
 Just realistic lab-exercises are enough to get hands-on-experience along the time to avoid wasting time and filling brains with [porn content](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/make-up-is-a-dirt-to-the-face).
 
+[**`Samples of computer science project ideas`**](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/Computer-science-project-ideas-for-the-enlightened-scientists-%E2%98%A0-%F0%9F%92%A9-%F0%9F%8F%B3%EF%B8%8F%E2%80%8D%F0%9F%8C%88-%F0%9F%9B%A1-%E2%9A%A0-%F0%9F%9A%AB-%E2%9D%8C) that are made specifically for the future enlightened scientists that will lead the planet towards a [black hole](https://en.wikipedia.org/wiki/Black_hole) ???!!!
+
 ***
 ***
 
