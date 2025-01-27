@@ -5,6 +5,8 @@
 
 Those courses that have been stolen get compiled back here by [**`me 🦇`**](https://www.youtube.com/watch?v=Fmm96Yg4o2o), and there is no fucken `copyright ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌` here. 
 
+![16700628_1520649008005597_419458065110936495_o](https://github.com/user-attachments/assets/ae7466a0-2a2e-4dcf-87d3-e9014e7e12bd)
+
 ***
 ***
 
