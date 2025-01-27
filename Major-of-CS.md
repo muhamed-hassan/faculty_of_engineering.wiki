@@ -3,6 +3,11 @@
 ***
 ***
 
+Those courses that have been stolen get compiled back here by [**`me 🦇`**](https://www.youtube.com/watch?v=Fmm96Yg4o2o), and there is no fucken `copyright ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌` here. 
+
+***
+***
+
 ## [Major](https://en.wikipedia.org/wiki/Academic_major):
 
 [Computer Science](https://en.wikipedia.org/wiki/Computer_science)
