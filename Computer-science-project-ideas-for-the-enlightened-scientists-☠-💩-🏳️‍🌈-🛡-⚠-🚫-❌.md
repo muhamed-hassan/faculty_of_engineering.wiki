@@ -1,3 +1,8 @@
+![61o-K8hT7oL](https://github.com/user-attachments/assets/4dc3e27f-719e-4197-a5ad-4238332dc3f3)
+
+***
+***
+
 ![giphyx](https://github.com/user-attachments/assets/1a1e0a05-e94b-4281-aa92-df59e2f8ccce)
 
 **1. E-commerce platform:** With the rise of the digital marketplace, there is competition among businesses to offer an easy-to-use platform and user interface. Businesses today prioritize user experience, customer security, engagement, performance, etc. Building an e-commerce platform therefore demands proficiency in the complex interplay of the user-user interface and the development of secure product information storage, data encryption for secure payment, customer data, order details, etc. 
