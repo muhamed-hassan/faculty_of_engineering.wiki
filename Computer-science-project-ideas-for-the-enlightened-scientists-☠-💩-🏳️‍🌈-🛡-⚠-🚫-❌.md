@@ -41,3 +41,7 @@ You can work on a project that focuses on the authentication system and providin
 **19. Food Delivery App:** Employ your front-end and back-end development prowess, integrate mapping services and payment gateways, and deliver an app that offers efficient food delivery service. 
 
 **20. Predictive Analysis Tool:** You can work on developing a tool applicable across industries for studying historical data and predicting future outcomes. 
+
+![giphy](https://github.com/user-attachments/assets/25555a8b-ca7c-4dec-98ec-53abd2e20474)
+
+![giphy (1)](https://github.com/user-attachments/assets/49afe2fc-dbb0-4279-aae4-c6601dd77916)
