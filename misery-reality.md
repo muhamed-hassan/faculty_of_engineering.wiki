@@ -1,3 +1,5 @@
+![389277430-01fb8fd0-9d2e-424d-b92e-b058403497f4](https://github.com/user-attachments/assets/69f4bfae-879b-4c20-b0e2-778070c7b22f)
+
 # [FYA](https://en.wiktionary.org/wiki/FYA):
 
 There is no ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌ need for [shitty graduation projects](https://youtu.be/ZLeqAF3ec5c).
@@ -18,5 +20,5 @@ v
 ***
 ***
 
-![fgqYCeTJ](https://github.com/user-attachments/assets/4cda8c30-cd40-44f6-8737-903105706e57)
+![battlefield_46_by_warhollium_dizou9z-fullview](https://github.com/user-attachments/assets/86bf7d88-dbad-4634-bc7a-2389076626e2)
 
