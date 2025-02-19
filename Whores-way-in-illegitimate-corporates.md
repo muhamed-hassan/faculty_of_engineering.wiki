@@ -1,5 +1,15 @@
 # [Illegitimate corporates](https://www.youtube.com/watch?v=dX_sHzGxB-U) ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌ => [`center of the universe` محور الكون](https://youtu.be/-_yAuBqFzmQ)
 
+![0_hZsxPk1vMpLNZsRH](https://github.com/user-attachments/assets/7aaa8ada-dfa2-4a49-990d-3f319750795b)
+
+![ComputerProgrammer_2061823_final-4f63692f824b42fd894812fd9d64aa12](https://github.com/user-attachments/assets/b9c27a13-ecfd-458a-a5b2-da2401ae1634)
+
+![O2oBuHGRUy_g3tSugSS_ixTRFKqL1UifcR1eXyFe15A](https://github.com/user-attachments/assets/d609b8df-30ed-47c3-aca9-20c82a78ac29)
+
+![Programmer](https://github.com/user-attachments/assets/bd00984a-3b08-4777-a12b-5a30089a26a1)
+
+![VozJFU49hXnInvLFfbC1oLj3bQ](https://github.com/user-attachments/assets/3d923873-7e41-41dd-968a-27f30e6b0977)
+
 ![computer-science_page-0001](https://github.com/user-attachments/assets/bad34a2d-727a-4906-a424-2bd1d7d287a5)
 
 ![datastructures-and-algorithms_page-0001](https://github.com/user-attachments/assets/7f7c69d3-7f4b-4256-99b9-e1932df9abac)
