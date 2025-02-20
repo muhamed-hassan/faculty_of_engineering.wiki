@@ -52,3 +52,6 @@ v
 ***
 
 ![Types-of-Engineering-Degrees](https://github.com/muhamed-hassan/safe_planet/assets/17825804/ec47e95c-4abf-4a63-8bd5-6ac0eb911c92)
+
+![IEEE-scaled](https://github.com/user-attachments/assets/ef00b908-0856-4fcc-9104-e37d402d5c1f)
+
