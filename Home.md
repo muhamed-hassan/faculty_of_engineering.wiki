@@ -70,3 +70,7 @@ v
 ![28e16977-760d-4c52-82ad-e434f4e6ed07](https://github.com/user-attachments/assets/2d7a0578-cfbe-49c6-81e7-ce28dd769323)
 
 ![GettyImages-471897042](https://github.com/user-attachments/assets/751f8dac-f458-4bb3-88ec-7636e2dc0d2b)
+
+![1200x675_cmsv2_a70f2354-2dbb-57d9-a28c-1b096df56ccb-4567232](https://github.com/user-attachments/assets/7dc5e20e-ffb9-4f7e-8ee9-11ea1441bbec)
+
+
