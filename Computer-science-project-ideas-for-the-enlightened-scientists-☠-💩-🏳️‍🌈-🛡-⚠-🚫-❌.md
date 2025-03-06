@@ -185,3 +185,9 @@ This project is math-heavy and requires you to have Python expertise. You can fi
 **20. MLOps End-To-End Machine Learning:**
  The MLOps End-To-End Machine Learning project is necessary for you to get hired by top companies. Nowadays, recruiters are looking for ML engineers who can create end-to-end systems using MLOps tools, data orchestration, and cloud computing. 
 In this project, you will build and deploy a location image classifier using TensorFlow, Streamlit, Docker, Kubernetes, cloudbuild, GitHub, and Google Cloud. The main goal is to automate building and deploying machine learning models into production using CI/CD. For guidance, read Machine Learning, Pipelines, Deployment, and MLOps tutorial.
+
+![seo-machine-learning-vs-ai-what-is-machine-learning_prxwjj](https://github.com/user-attachments/assets/20ae105a-f1bb-4f8c-a6ad-5db926367162)
+
+***
+
+
