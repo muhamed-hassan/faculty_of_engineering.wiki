@@ -129,6 +129,8 @@ You can work on a project that focuses on the authentication system and providin
 
 ***
 
+![ai-chatbot-best-practices](https://github.com/user-attachments/assets/d20b9921-7d96-4322-8f77-5a1dbb08173f)
+
 **1. Predict Energy Consumption:** In the Predict Energy Consumption project, you will use regression and machine learning models to predict daily power consumption based on temporal factors like time of day and temperature. The goal is to uncover patterns that can optimize energy usage, improving efficiency and reducing costs. This is particularly important for utilities and businesses aiming to reduce operational expenses, promote energy conservation, and better manage their resources in a more sustainable way.
  The Predict Energy Consumption project is a guided project, but you can replicate the objectives on a different dataset, such as Seoul's Bike Sharing Demand. Working on a completely new dataset will help you with code debugging and improve your problem-solving skills.
 
