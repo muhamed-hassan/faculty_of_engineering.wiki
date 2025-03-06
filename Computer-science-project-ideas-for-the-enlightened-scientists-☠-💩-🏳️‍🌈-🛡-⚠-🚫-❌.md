@@ -188,6 +188,4 @@ In this project, you will build and deploy a location image classifier using Ten
 
 ![seo-machine-learning-vs-ai-what-is-machine-learning_prxwjj](https://github.com/user-attachments/assets/20ae105a-f1bb-4f8c-a6ad-5db926367162)
 
-***
-
 
