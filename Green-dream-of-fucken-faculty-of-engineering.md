@@ -48,7 +48,7 @@
 
 ![mechanical-engineering-fe-exam-practice](https://github.com/user-attachments/assets/ef094fed-6572-4cda-8062-92a5d01cd754)
 
-![mechanical-engineering-wallpaper-3](https://github.com/user-attachments/assets/8e6151fa-b9ab-4cd4-b927-35306db775f8)
+![ecoflo-GV-Pneumatic-Control-GV-1-01](https://github.com/user-attachments/assets/2902b15c-93d3-41d2-94ff-e6c6fba78909)
 
 ![Ontario Electrical Certification](https://github.com/user-attachments/assets/88a1d0b1-560b-4925-974d-079d0f52d372)
 
