@@ -40,7 +40,9 @@
 
 ![drafting-engineering](https://github.com/user-attachments/assets/b143a667-e03d-4996-9a54-f50a101c95ac)
 
-![engineering-background-tzirlj84o47ln4ul](https://github.com/user-attachments/assets/c427f381-a29b-48e5-a5eb-f0033a3c42e2)
+![gears-lifestyle-03 min](https://github.com/user-attachments/assets/8460e0ba-b507-4d92-9f24-c9aa71c3a8b7)
+
+![hind-gear-industries-02](https://github.com/user-attachments/assets/59b5c60c-a3f5-4685-981c-2cbc498ddee3)
 
 ![exploded-view-starter-motor-vehicle-vector-32791482](https://github.com/user-attachments/assets/344fc888-7160-412c-a4cf-b01d8946bad3)
 
