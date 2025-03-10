@@ -1,5 +1,7 @@
 # [Illegitimate corporates](https://www.youtube.com/watch?v=dX_sHzGxB-U) ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌ => [`center of the universe` محور الكون](https://youtu.be/-_yAuBqFzmQ)
 
+## [Prostitution in Software Development Industry ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Prostitution-in-Software-Development-Industry)
+
 ![0_hZsxPk1vMpLNZsRH](https://github.com/user-attachments/assets/7aaa8ada-dfa2-4a49-990d-3f319750795b)
 
 ![ComputerProgrammer_2061823_final-4f63692f824b42fd894812fd9d64aa12](https://github.com/user-attachments/assets/b9c27a13-ecfd-458a-a5b2-da2401ae1634)
