@@ -2,6 +2,8 @@
 
 ## [Prostitution in Software Development Industry ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Prostitution-in-Software-Development-Industry)
 
+![problem-maker_problem-solver](https://github.com/user-attachments/assets/2dbecf93-6a8a-4bc7-a8d8-21fa8147ec1b)
+
 ![0_hZsxPk1vMpLNZsRH](https://github.com/user-attachments/assets/7aaa8ada-dfa2-4a49-990d-3f319750795b)
 
 ![ComputerProgrammer_2061823_final-4f63692f824b42fd894812fd9d64aa12](https://github.com/user-attachments/assets/b9c27a13-ecfd-458a-a5b2-da2401ae1634)
