@@ -2,6 +2,16 @@
 
 ## [Prostitution in Software Development Industry ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Prostitution-in-Software-Development-Industry)
 
+![swings_hero_1440x560](https://github.com/user-attachments/assets/f6060a4b-d98c-45e7-80c3-251f6659a5be)
+
+![Toddler-Swing-Frame](https://github.com/user-attachments/assets/a4164011-0c1f-4d0d-ada9-827d16c08bdf)
+
+![premium_photo-1699987045794-0efcfe331ebb](https://github.com/user-attachments/assets/a8a4e93d-2518-4f60-8ca2-5b32c6a26b04)
+
+![8FSSB-19](https://github.com/user-attachments/assets/edfcdb3f-3723-4842-8cc6-7a78691c7443)
+
+![srx_MADISON_FRANKLIN_SWINGS08](https://github.com/user-attachments/assets/50ec10da-d16e-42f0-bfc8-438c66e795ad)
+
 ![problem-maker_problem-solver](https://github.com/user-attachments/assets/2dbecf93-6a8a-4bc7-a8d8-21fa8147ec1b)
 
 ![0_hZsxPk1vMpLNZsRH](https://github.com/user-attachments/assets/7aaa8ada-dfa2-4a49-990d-3f319750795b)
