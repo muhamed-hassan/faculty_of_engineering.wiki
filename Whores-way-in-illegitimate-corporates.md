@@ -4,7 +4,7 @@
 
 ![swings_hero_1440x560](https://github.com/user-attachments/assets/f6060a4b-d98c-45e7-80c3-251f6659a5be)
 
-![Toddler-Swing-Frame](https://github.com/user-attachments/assets/a4164011-0c1f-4d0d-ada9-827d16c08bdf)
+![c18037f60004e6bbc68f3e011c77f349](https://github.com/user-attachments/assets/78426078-7105-4997-aebd-9bfed4681683)
 
 ![premium_photo-1699987045794-0efcfe331ebb](https://github.com/user-attachments/assets/a8a4e93d-2518-4f60-8ca2-5b32c6a26b04)
 
