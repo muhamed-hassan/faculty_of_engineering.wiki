@@ -53,3 +53,14 @@
 # [Diversity and inclusion:](https://en.wikipedia.org/wiki/Diversity,_equity,_and_inclusion) ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌
 
 ![aluate-Your-Teaching-for-Diversity-and-Inclusion_web-1024x881](https://github.com/user-attachments/assets/46a9d8bb-fdd7-4d74-8da5-ba1bcff81c15)
+
+***
+***
+
+# Pimps and whores of private corporates:
+
+![inspirational-success-stories](https://github.com/user-attachments/assets/d5706803-ab2c-40cd-8b7d-30cb00b3a581)
+
+
+
+
