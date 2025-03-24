@@ -1,3 +1,5 @@
+# [Scandals of feminism](https://github.com/muhamed-hassan/self-care/wiki/Scandals-of-feminism)
+
 ![Women in Tech Quotes - Anna Radulovski](https://github.com/user-attachments/assets/ec574600-e56b-4f05-8536-2caee7d0920b)
 
 ![3gVcFbDGnEKtxi5Enc-1Cw](https://github.com/user-attachments/assets/3e798a61-c9b5-4c6a-bbf3-9cff0c40e05c)
