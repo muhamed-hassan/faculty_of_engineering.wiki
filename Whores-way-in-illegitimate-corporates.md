@@ -75,6 +75,8 @@
 
 # [Women in tech](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/Women-in-tech) 🏳️‍🌈
 
+# [Working without CS degree](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/Working-without-CS-degree)
+
 # WTF are [nobel prizes](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/Nobel-prizes) for beginners !!! ??? 🤪 🤡 💩 🏳️‍🌈
 
 ***
