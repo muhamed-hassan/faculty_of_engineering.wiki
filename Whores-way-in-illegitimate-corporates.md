@@ -57,7 +57,7 @@
 ***
 ***
 
-# Pimps and whores of private corporates:
+# Pimps and whores of private corporates: ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌
 
 ![inspirational-success-stories](https://github.com/user-attachments/assets/d5706803-ab2c-40cd-8b7d-30cb00b3a581)
 
