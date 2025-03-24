@@ -42,28 +42,6 @@
 
 ![class-for-teams-release-image](https://github.com/user-attachments/assets/ad7907be-9375-4e1e-9a66-5eaed0365d50)
 
-![_Summer Camp Flyer](https://github.com/user-attachments/assets/5fb978ac-425a-4ea8-b026-49ee771487f4)
-
-![63d1a27c7da1f291e1f7d26e_0127_Stem-for-Kids_Blog_Hero_01](https://github.com/user-attachments/assets/add4a13d-e949-48ee-b271-4f6779f8501e)
-
-![Coding-class-3-1](https://github.com/user-attachments/assets/f9abd015-ec4e-40e7-a86c-fb5e194465a7)
-
-![coding-robotics-3d-design](https://github.com/user-attachments/assets/53996383-77a2-4026-bd36-e99d0630ec98)
-
-![Computing-page_2023](https://github.com/user-attachments/assets/25ab20fe-d76e-4cd5-b34c-128d73a740dd)
-
-![Kids-happy-building-robot-cars](https://github.com/user-attachments/assets/76f4ec0f-b01e-4f1e-96c8-75e3a5e18948)
-
-![maxresdefault](https://github.com/user-attachments/assets/a01fdec2-6014-4e20-aefd-2ae9e1245db5)
-
-![robotics-computerxplorers-activities](https://github.com/user-attachments/assets/7b34b1ff-9cca-4ebe-8c56-d76eb5714a2f)
-
-![STEM-Careers-Feature](https://github.com/user-attachments/assets/6634de57-ac6e-493d-92fb-789171493c01)
-
-![students](https://github.com/user-attachments/assets/1146b09c-e889-4bdb-98ba-922f3f0c6609)
-
-![whatsapp-image-2022-01-04-at-24042-pm](https://github.com/user-attachments/assets/a4b9f177-8766-402c-aa25-f7dc21fa3b04)
-
 ![image9-92b6cfa50e5e96b44eb33723d9d10ff06c45290e06ba38458383b290a9d3a744](https://github.com/user-attachments/assets/4cb0867d-6430-40cd-a2ba-8b2acece6dec)
 
 ![How-to-Draft-A-Strategic-and-Encouraging-Policy-scaled](https://github.com/user-attachments/assets/63112966-1b21-45c6-8120-6047c5b0b715)
@@ -75,7 +53,9 @@
 
 # [Women in tech](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/Women-in-tech) 🏳️‍🌈
 
-# [Working without CS degree](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/Working-without-CS-degree)
+# [Working without CS degree](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/Working-without-CS-degree) 🏳️‍🌈
+
+# [Illegal contents for kids](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/Illegal-contents-for-kids) 🏳️‍🌈
 
 # WTF are [nobel prizes](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/Nobel-prizes) for beginners !!! ??? 🤪 🤡 💩 🏳️‍🌈
 
