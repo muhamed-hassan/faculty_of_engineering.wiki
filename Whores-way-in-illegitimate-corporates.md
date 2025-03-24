@@ -43,7 +43,7 @@
 
 # [Illegal contents for kids](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/Illegal-contents-for-kids) 🏳️‍🌈
 
-# [Internships at private corporates](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/Demonstrating-wrong-contents-in-private-corporates)
+# [Internships at private corporates](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/Demonstrating-wrong-contents-in-private-corporates) 🏳️‍🌈
 
 # WTF are [nobel prizes](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/Nobel-prizes) for beginners !!! ??? 🤪 🤡 💩 🏳️‍🌈
 
