@@ -61,6 +61,8 @@
 
 ![inspirational-success-stories](https://github.com/user-attachments/assets/d5706803-ab2c-40cd-8b7d-30cb00b3a581)
 
+![Protect-Yourself-Against-Negative-Energy](https://github.com/user-attachments/assets/69a8ef36-e0ec-42f9-940f-379f8bbe13c3)
 
+![what-is-innovation](https://github.com/user-attachments/assets/c0b4f866-70ab-4290-a95c-daadec06765d)
 
 
