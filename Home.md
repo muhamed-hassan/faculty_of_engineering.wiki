@@ -73,4 +73,7 @@ v
 
 ![1200x675_cmsv2_a70f2354-2dbb-57d9-a28c-1b096df56ccb-4567232](https://github.com/user-attachments/assets/7dc5e20e-ffb9-4f7e-8ee9-11ea1441bbec)
 
+![CRA-CReative-2-scaled](https://github.com/user-attachments/assets/70ae702b-d27e-462f-bd5d-6a6178fc4713)
+
+![montes-cigar-guide](https://github.com/user-attachments/assets/a2f3b524-a2b3-4bb7-8098-59309094398a)
 
