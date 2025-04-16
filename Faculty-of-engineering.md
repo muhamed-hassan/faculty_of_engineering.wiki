@@ -39,3 +39,12 @@
 ![CRA-CReative-2-scaled](https://github.com/user-attachments/assets/70ae702b-d27e-462f-bd5d-6a6178fc4713)
 
 ![montes-cigar-guide](https://github.com/user-attachments/assets/a2f3b524-a2b3-4bb7-8098-59309094398a)
+
+![gty-weed-er-170414_hpMain_3](https://github.com/user-attachments/assets/e3a38e7c-139f-4f88-89e0-2db1741124fb)
+
+![skynews-drugs-class-a_5804384](https://github.com/user-attachments/assets/43354b05-dd16-4dd0-a9b7-04153cf65d90)
+
+![From Cannabis to Opioids, Meth, and Cocaine Drugs Are Linked to More AF](https://github.com/user-attachments/assets/ecb2a497-fe4b-458b-b303-1ebcd5506471)
+
+
+
