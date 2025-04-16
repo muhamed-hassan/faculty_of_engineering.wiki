@@ -35,6 +35,8 @@ v
 ***
 ***
 
+![giphy-1](https://github.com/user-attachments/assets/7d5c61f4-81b5-4d64-96c3-a3f4fe73efd2)
+
 # Faculty of [Engineering](https://en.wikipedia.org/wiki/Engineering):
 
 * Should be 4 years across the [globe](https://en.wikipedia.org/wiki/Earth).
@@ -46,8 +48,6 @@ v
       - building internal systems to employees
     - programming hardware effectively
     - effective IT departments to support organizations in their daily work
-
-![giphy-1](https://github.com/user-attachments/assets/7d5c61f4-81b5-4d64-96c3-a3f4fe73efd2)
 
 ***
 
