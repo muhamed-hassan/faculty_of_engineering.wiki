@@ -2,7 +2,7 @@
 
 # FYI / FYA:
 
-There is no ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌ need for [shitty graduation projects](https://youtu.be/ZLeqAF3ec5c).
+There is no ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌ need to buy [shitty graduation projects](https://youtu.be/ZLeqAF3ec5c) from uneducated thugs globally. However you shall get hands-on-experience during your education as working on given tasks, assignments, labs, ..., etc - via [teaching assistants](https://en.wikipedia.org/wiki/Teaching_assistant).
 
 Just realistic lab-exercises are enough to get hands-on-experience along the time to avoid wasting time and filling brains with [porn content](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/make-up-is-a-dirt-to-the-face).
 
