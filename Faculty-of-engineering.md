@@ -46,5 +46,7 @@
 
 ![From Cannabis to Opioids, Meth, and Cocaine Drugs Are Linked to More AF](https://github.com/user-attachments/assets/ecb2a497-fe4b-458b-b303-1ebcd5506471)
 
+![brands-of-hookah-shisha](https://github.com/user-attachments/assets/0287c294-538e-4d94-b747-849a7db01507)
 
+![Vaping-in-office](https://github.com/user-attachments/assets/1b316c29-9aff-4d5d-a7b7-28cee2ad1aa3)
 
