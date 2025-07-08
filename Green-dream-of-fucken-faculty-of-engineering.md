@@ -84,6 +84,10 @@
 
 ![Herobanner-S_1420x980px_SUS_Saudi-Aramco](https://github.com/user-attachments/assets/71ca7921-0f0e-41ac-b3c1-141c965c0cc7)
 
+![66d11cf515294-01ab3f15700b0a81034c1b4b0ce88f39d998876f](https://github.com/user-attachments/assets/e9d306ce-9981-4154-830c-681ee37dbc0e)
+
+![GFI-insidermonkey-1697423194712](https://github.com/user-attachments/assets/f8f6e26c-3acd-4461-94c5-78f7f3c90261)
+
 ***
 ***
 
