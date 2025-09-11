@@ -18,8 +18,6 @@
 
 [Information technology benefits and usages in our lifes](https://en.wikipedia.org/wiki/Information_technology)
 
-[REST](https://en.wikipedia.org/wiki/Representational_state_transfer)
-
 [Database Systems](https://en.wikipedia.org/wiki/Database)
 
 [Distributed Computing](https://en.wikipedia.org/wiki/Distributed_computing)
@@ -40,3 +38,5 @@
 * [Confidentiality](https://en.wikipedia.org/wiki/Confidentiality)
 
 [Software Architecture](https://en.wikipedia.org/wiki/Software_architecture)
+
+[Web basics](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/Web-basics)
