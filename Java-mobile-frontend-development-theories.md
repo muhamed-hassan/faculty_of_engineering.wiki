@@ -20,8 +20,6 @@
 
 [Information technology benefits and usages in our lifes](https://en.wikipedia.org/wiki/Information_technology)
 
-[REST](https://en.wikipedia.org/wiki/Representational_state_transfer)
-
 [Software Debugging](https://en.wikipedia.org/wiki/Debugging)
 
 [Code Review](https://github.com/muhamed-hassan/code_review_guideline)
@@ -36,3 +34,5 @@
 * [Confidentiality](https://en.wikipedia.org/wiki/Confidentiality)
 
 [Software Architecture](https://en.wikipedia.org/wiki/Software_architecture)
+
+[Web basics](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/Web-basics)
