@@ -36,11 +36,6 @@
 [Web basics](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/Web-basics)
 
 [User interface design](https://en.wikipedia.org/wiki/User_interface_design)
-
 * [User experience design](https://en.wikipedia.org/wiki/User_experience_design)
-
 * [Software localization](https://en.wikipedia.org/wiki/Internationalization_and_localization)
-
 * [Colors in digital form](https://en.wikipedia.org/wiki/Color_theory)
-
-* [Digital image processing](https://en.wikipedia.org/wiki/Digital_image_processing)
