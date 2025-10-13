@@ -43,3 +43,8 @@
 * [Colors in digital form](https://en.wikipedia.org/wiki/Color_theory)
 
 Overview about [development framework](https://en.wikipedia.org/wiki/Android_SDK) during the last year plus team-exercises about its usage in work environment 
+
+***
+
+![photo-1619266465172-02a857c3556d](https://github.com/user-attachments/assets/940b5873-17ae-40f7-b1fe-5b8642171033)
+
