@@ -40,3 +40,5 @@
 [Software Architecture](https://en.wikipedia.org/wiki/Software_architecture)
 
 [Web basics](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/Web-basics)
+
+Overview about development framework during the last year plus team-exercises about its usage in work environment 
