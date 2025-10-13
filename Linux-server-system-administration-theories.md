@@ -21,3 +21,8 @@
 [System Administration](https://github.com/muhamed-hassan/safe_planet/wiki/System-Administration)
 
 [Software Deployment](https://en.wikipedia.org/wiki/Software_deployment)
+
+***
+
+![usa--hawaii--volcanoes-national-park--kilauea-erupting](https://github.com/user-attachments/assets/c54a690d-5a61-415c-bb8f-105e07a8af10)
+
