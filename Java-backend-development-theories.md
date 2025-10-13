@@ -41,4 +41,9 @@
 
 [Web basics](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/Web-basics)
 
-Overview about [development framework](https://en.wikipedia.org/wiki/Spring_Framework) during the last year plus team-exercises about its usage in work environment 
+Overview about [development framework](https://en.wikipedia.org/wiki/Spring_Framework) during the last year plus team-exercises about its usage in work environment
+
+***
+
+![2019Nature___Volcanoes_Thick_cloud_of_black_smoke_above_a_spewing_volcano_136049_23](https://github.com/user-attachments/assets/92008413-2b1b-42e5-860b-627dd9939251)
+
