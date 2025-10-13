@@ -41,3 +41,8 @@
 * [Colors in digital form](https://en.wikipedia.org/wiki/Color_theory)
 
 Overview about [development framework](https://en.wikipedia.org/wiki/React_(software)) during the last year plus team-exercises about its usage in work environment 
+
+***
+
+![Erta-Ale-Ethiopia](https://github.com/user-attachments/assets/8439e1c0-b3a5-4126-a9ec-83738b7e0ffc)
+
