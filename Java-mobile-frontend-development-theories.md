@@ -41,3 +41,5 @@
 * [User experience design](https://en.wikipedia.org/wiki/User_experience_design)
 * [Software localization](https://en.wikipedia.org/wiki/Internationalization_and_localization)
 * [Colors in digital form](https://en.wikipedia.org/wiki/Color_theory)
+
+Overview about development framework during the last year plus team-exercises about its usage in work environment 
