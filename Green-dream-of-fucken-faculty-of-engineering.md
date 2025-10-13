@@ -58,6 +58,8 @@
 
 ![photo-1517420704952-d9f39e95b43e](https://github.com/user-attachments/assets/89c59437-ced6-4460-87a5-a6d785cd6758)
 
+![download](https://github.com/user-attachments/assets/07355c86-eda4-4828-8172-49ddfbdfe314)
+
 ![power_electr](https://github.com/user-attachments/assets/91ca9c88-b7c4-4de9-b054-7f3a4cf72127)
 
 ![Power-Engineering-Concentration-Hero-1600x900](https://github.com/user-attachments/assets/034aa23d-7633-40bc-9621-4f02ba34ac72)
