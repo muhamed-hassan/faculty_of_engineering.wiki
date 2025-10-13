@@ -20,6 +20,8 @@
 
 [Database Systems](https://en.wikipedia.org/wiki/Database)
 
+[Distributed Computing](https://en.wikipedia.org/wiki/Distributed_computing)
+
 [Software Debugging](https://en.wikipedia.org/wiki/Debugging)
 
 [Code Review](https://github.com/muhamed-hassan/code_review_guideline)
