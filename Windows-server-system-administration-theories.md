@@ -22,3 +22,8 @@ Windows OS
 System administration from Windows-OS POV
 
 [Software deployment from Windows-OS POV](https://en.wikipedia.org/wiki/Software_deployment)
+
+***
+
+![volcano-background-z3ouk41h3zvw2vyg](https://github.com/user-attachments/assets/632fe643-fe15-4f79-851a-f2ed43238fd1)
+
