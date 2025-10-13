@@ -12,3 +12,7 @@
 
 [Information Privacy](https://en.wikipedia.org/wiki/Information_privacy)
 * [Confidentiality](https://en.wikipedia.org/wiki/Confidentiality)
+
+***
+
+![volcano-eruption-wallpaper-hd-9367-1920x1080](https://github.com/user-attachments/assets/52b26565-9fe1-4847-9ac9-c7bf410e71e6)
