@@ -42,4 +42,4 @@
 * [Software localization](https://en.wikipedia.org/wiki/Internationalization_and_localization)
 * [Colors in digital form](https://en.wikipedia.org/wiki/Color_theory)
 
-Overview about development framework during the last year plus team-exercises about its usage in work environment 
+Overview about [development framework](https://en.wikipedia.org/wiki/Android_SDK) during the last year plus team-exercises about its usage in work environment 
