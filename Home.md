@@ -1,3 +1,9 @@
+# FYI/FYA: 
+
+Faculty of computer science and faculty of science shall not exist ☠ ❌. The graduates of **`secondary school`** shall enroll to faculty of engineering if they chose to do that after having a **`pass score`** at minimum ✅ 🌍. The subjects of physics, chemistry and biology are already been taught within the secondary education phase ✅ 🌍. The current global misery ❌ happened because of the terrorists of countryside ☠.
+
+***
+
 ![image_013f8438-646c-484e-a901-120c3b16fe1020230603_134140](https://github.com/muhamed-hassan/safe_planet/assets/17825804/eb41e174-5eaf-47bd-8650-d9818987502a)
 
 ![giphy](https://github.com/muhamed-hassan/safe_planet/assets/17825804/abb3f77d-a38f-4082-ac1a-eed6eea057e6)
