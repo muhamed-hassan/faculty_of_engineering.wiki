@@ -6,7 +6,7 @@
 
 [Systems Analysis](https://en.wikipedia.org/wiki/Systems_analysis)
 
-[Software Engineering](https://en.wikipedia.org/wiki/Software_engineering)
+[Software development](https://en.wikipedia.org/wiki/Software_development)
 
 [Information technology benefits and usages in our lifes](https://en.wikipedia.org/wiki/Information_technology)
 
