@@ -8,7 +8,7 @@
 
 [Data Structures and Algorithms](https://en.wikipedia.org/wiki/Algorithms_%2B_Data_Structures_%3D_Programs)
 
-[Software Engineering](https://en.wikipedia.org/wiki/Software_engineering)
+[Software development](https://en.wikipedia.org/wiki/Software_development)
 
 [Information technology benefits and usages in our lifes](https://en.wikipedia.org/wiki/Information_technology)
 
