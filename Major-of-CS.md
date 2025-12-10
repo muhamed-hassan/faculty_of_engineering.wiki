@@ -19,34 +19,24 @@
 ## [Minor](https://en.wikipedia.org/wiki/Academic_minor):
 
 * [Java backend development](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/Java-backend-development-theories)
-  - To work as:
-    - [(Junior | Senior) Java Developer [Backend]](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-and-Ethical-Development-Specialization)
-    - [Java Architect](https://github.com/muhamed-hassan/safe_planet/wiki/Architectural-Components)
+  - To start your career as a **Junior Java developer [Backend]**
 * [JavaScript web-frontend development](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/JavaScript-web-frontend-development-theories)
-  - To work as:
-    - [(Junior | Senior) JavaScript Developer [Web-Frontend]](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-and-Ethical-Development-Specialization)
+  - To start your career as a **Junior JavaScript developer [Web-frontend]**
 * [Java mobile-frontend development](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/Java-mobile-frontend-development-theories)
-  - To work as:
-    - [(Junior | Senior) Java Developer [Mobile-Frontend]](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-and-Ethical-Development-Specialization)
+  - To start your career as a **Junior Java developer [Mobile-frontend]**
 * [C# backend development](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/C%23-backend-development-theories)
-  - Check [preparation of Junior C# Developer [Backend]](https://github.com/muhamed-hassan/c-sharp-dev-foundation) for more details
-  - [Type of organizations](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Extras) where you can add REAL-VALUE
+  - To start your career as a **Junior C# developer [Backend]**
 * [Linux-server system administration](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/Linux-server-system-administration-theories)
-  - To work as:
-    - [(Junior | Senior) System Admin [Linux Based]](https://github.com/muhamed-hassan/safe_planet/wiki/System-Administration)
+  - To start your career as a **Junior system admin [Linux Based]**
 * [Windows-server system administration](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/Windows-server-system-administration-theories)
-  - To work as:
-    - [(Junior | Senior) System Admin (windows based)](https://github.com/muhamed-hassan/internal-it-unit/wiki#required-titles) in IT department
-    - [(Junior | Senior) System Admin (windows based)](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Extras) in software development department
+  - To start your career as a **Junior system admin [Windows Based]** in IT department `OR`
+  - To start your career as a **Junior system admin [Windows Based]** in software development department
 * [System analysis](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/System-analysis-theories)
-  - To work as:
-    - [Business Analyst](https://en.wikipedia.org/wiki/Business_analyst)
+  - To start your career as a [business analyst](https://en.wikipedia.org/wiki/Business_analyst)
 * [C++ hardware development](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/C-plus-plus-hardware-development-theories)
-  - Check [preparation of Junior C++ Developer](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation) for more details
-  - [Type of organizations](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Extras-1) where you can add REAL-VALUE
+  - To start your career as a **Junior C++ developer**
 * [Network engineering](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/Network-engineering-theories)
-  - To work as:
-    - [(Junior | Senior) Network Engineer](https://github.com/muhamed-hassan/internal-it-unit/wiki#required-titles)
+  - To start your career as a **Junior network engineer**
 
 ***
 ***
