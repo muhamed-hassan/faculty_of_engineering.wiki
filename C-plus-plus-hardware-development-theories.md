@@ -20,7 +20,7 @@
 
 [Computer Architecture](https://en.wikipedia.org/wiki/Computer_architecture)
 
-Digital design
+Digital circuits
 
 [Computer Networks](https://en.wikipedia.org/wiki/Computer_network)
 
