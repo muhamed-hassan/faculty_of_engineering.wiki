@@ -20,7 +20,7 @@
 
 [Computer Architecture](https://en.wikipedia.org/wiki/Computer_architecture)
 
-[Processor Design](https://en.wikipedia.org/wiki/Processor_design)
+Digital design
 
 [Computer Networks](https://en.wikipedia.org/wiki/Computer_network)
 
