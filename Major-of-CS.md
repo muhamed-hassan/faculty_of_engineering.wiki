@@ -18,23 +18,25 @@
 
 ## [Minor](https://en.wikipedia.org/wiki/Academic_minor):
 
-* [Java backend development](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/Java-backend-development-theories)
-  - To start your career as a **Junior Java developer [Backend]**
-* [JavaScript web-frontend development](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/JavaScript-web-frontend-development-theories)
-  - To start your career as a **Junior JavaScript developer [Web-frontend]**
-* [Java mobile-frontend development](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/Java-mobile-frontend-development-theories)
-  - To start your career as a **Junior Java developer [Mobile-frontend]**
-* [C# backend development](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/C%23-backend-development-theories)
-  - To start your career as a **Junior C# developer [Backend]**
-* [Linux-server system administration](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/Linux-server-system-administration-theories)
-  - To start your career as a **Junior system admin [Linux Based]**
-* [Windows-server system administration](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/Windows-server-system-administration-theories)
-  - To start your career as a **Junior system admin [Windows Based]** in IT department `OR`
-  - To start your career as a **Junior system admin [Windows Based]** in software development department
-* [System analysis](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/System-analysis-theories)
-  - To start your career as a [business analyst](https://en.wikipedia.org/wiki/Business_analyst)
-* [C++ hardware development](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/C-plus-plus-hardware-development-theories)
-  - To start your career as a **Junior C++ developer**
+* Software development:
+  - [Java backend development](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/Java-backend-development-theories)
+    - To start your career as a **Junior Java developer [Backend]**
+  - [JavaScript web-frontend development](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/JavaScript-web-frontend-development-theories)
+    - To start your career as a **Junior JavaScript developer [Web-frontend]**
+  - [Java mobile-frontend development](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/Java-mobile-frontend-development-theories)
+    - To start your career as a **Junior Java developer [Mobile-frontend]**
+  - [C# backend development](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/C%23-backend-development-theories)
+    - To start your career as a **Junior C# developer [Backend]**
+  - [C++ hardware development](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/C-plus-plus-hardware-development-theories)
+    - To start your career as a **Junior C++ developer**
+
+* System administration:
+  - [Linux-server](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/Linux-server-system-administration-theories)
+    - To start your career as a **Junior system admin [Linux Based]** in software development department
+  - [Windows-server](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/Windows-server-system-administration-theories)    
+    - To start your career as a **Junior system admin [Windows Based]** in software development department `OR`
+    - To start your career as a **Junior system admin [Windows Based]** in IT department
+
 * [Network engineering](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/Network-engineering-theories)
   - To start your career as a **Junior network engineer**
 
