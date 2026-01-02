@@ -1,3 +1,7 @@
+![Anonymous Slogan Wallpaper In Resolution](https://github.com/user-attachments/assets/fea7f317-082f-4399-98b3-b0fcc0a2ed40)
+
+***
+
 # FYI/FYA: 
 
 Faculty of computer science and faculty of science shall not exist ☠ ❌. The graduates of **`secondary school`** shall enroll to faculty of engineering if they chose to do that after having a **`pass score`** at minimum ✅ 🌍. The subjects of physics, chemistry and biology are already been taught within the secondary education phase ✅ 🌍. The current global misery ❌ happened because of the terrorists of countryside ☠.
