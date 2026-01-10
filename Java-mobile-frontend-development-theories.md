@@ -1,48 +1,46 @@
-# Theories:
+* Computing
 
-[Computing](https://en.wikipedia.org/wiki/Computing)
+* Java programming language
 
-[Java Programming Language](https://en.wikipedia.org/wiki/Java_(programming_language))
+* Mobile frontend development
+  - XML
 
-[Mobile Frontend Development](https://en.wikipedia.org/wiki/Mobile_app_development)
-* [XML](https://en.wikipedia.org/wiki/XML)
+* Operating systems [Android]
 
-[Operating Systems](https://en.wikipedia.org/wiki/Operating_system)
+* Enterprise information systems
 
-[Android OS](https://en.wikipedia.org/wiki/Android_(operating_system))
-* [Android SDK](https://en.wikipedia.org/wiki/Android_SDK)
+* Data structures and algorithms
 
-[Enterprise Information Systems](https://en.wikipedia.org/wiki/Enterprise_information_system)
+* Software development
 
-[Data Structures and Algorithms](https://en.wikipedia.org/wiki/Algorithms_%2B_Data_Structures_%3D_Programs)
+* Information technology benefits and usages in our lives
 
-[Software development](https://en.wikipedia.org/wiki/Software_development)
+* Software debugging
 
-[Information technology benefits and usages in our lifes](https://en.wikipedia.org/wiki/Information_technology)
+* Code review
 
-[Software Debugging](https://en.wikipedia.org/wiki/Debugging)
+* Discrete mathematics
 
-[Code Review](https://github.com/muhamed-hassan/code_review_guideline)
+* Information security
 
-[Discrete Mathematics](https://en.wikipedia.org/wiki/Discrete_mathematics)
+* Computer networks
 
-[Information Security](https://en.wikipedia.org/wiki/Information_security)
+* Information privacy and confidentiality
 
-[Computer Networks](https://en.wikipedia.org/wiki/Computer_network)
+* Software architecture
 
-[Information Privacy](https://en.wikipedia.org/wiki/Information_privacy)
-* [Confidentiality](https://en.wikipedia.org/wiki/Confidentiality)
+* Web service
+  - REST
+  - HTTP
+  - MIME types
+  - JSON
+  - URL
 
-[Software Architecture](https://en.wikipedia.org/wiki/Software_architecture)
+* User interface design
+  - User experience design
+  - Colors in digital form
 
-[Web basics](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/Web-basics)
-
-[User interface design](https://en.wikipedia.org/wiki/User_interface_design)
-* [User experience design](https://en.wikipedia.org/wiki/User_experience_design)
-* [Software localization](https://en.wikipedia.org/wiki/Internationalization_and_localization)
-* [Colors in digital form](https://en.wikipedia.org/wiki/Color_theory)
-
-Overview about [development framework](https://en.wikipedia.org/wiki/Android_SDK) during the last year plus team-exercises about its usage in work environment 
+* Overview about Android SDK framework during the last year plus team-exercises about its usage in work environment 
 
 ***
 
