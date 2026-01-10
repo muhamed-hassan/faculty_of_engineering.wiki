@@ -18,6 +18,8 @@
 
 * Software debugging
 
+* Software testing
+
 * Code review
 
 * Discrete mathematics
