@@ -4,8 +4,6 @@
 
 * Discrete mathematics
 
-* Computer architecture
-
 * Computer networks
 
 ***
