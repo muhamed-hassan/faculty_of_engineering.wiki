@@ -1,26 +1,20 @@
-# Theories:
+* Computing
 
-[Computing](https://en.wikipedia.org/wiki/Computing)
+* Operating systems [Linux (Ubuntu)]
 
-[Operating Systems](https://en.wikipedia.org/wiki/Operating_system)
+* Information technology benefits and usages in our lives
 
-[Linux](https://en.wikipedia.org/wiki/Linux)
-* [Ubuntu OS](https://en.wikipedia.org/wiki/Ubuntu)
+* Discrete mathematics
 
-[Information technology benefits and usages in our lifes](https://en.wikipedia.org/wiki/Information_technology)
+* Information security
 
-[Discrete Mathematics](https://en.wikipedia.org/wiki/Discrete_mathematics)
+* Computer networks
 
-[Information Security](https://en.wikipedia.org/wiki/Information_security)
+* Information privacy and confidentiality
 
-[Computer Networks](https://en.wikipedia.org/wiki/Computer_network)
+* System administration
 
-[Information Privacy](https://en.wikipedia.org/wiki/Information_privacy)
-* [Confidentiality](https://en.wikipedia.org/wiki/Confidentiality)
-
-[System Administration](https://github.com/muhamed-hassan/safe_planet/wiki/System-Administration)
-
-[Software Deployment](https://en.wikipedia.org/wiki/Software_deployment)
+* Software deployment
 
 ***
 
