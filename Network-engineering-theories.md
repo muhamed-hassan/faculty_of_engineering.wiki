@@ -1,14 +1,12 @@
-# Theories:
+* Computing
 
-[Computing](https://en.wikipedia.org/wiki/Computing)
+* Information technology benefits and usages in our lives
 
-[Information technology benefits and usages in our lifes](https://en.wikipedia.org/wiki/Information_technology)
+* Discrete mathematics
 
-[Discrete Mathematics](https://en.wikipedia.org/wiki/Discrete_mathematics)
+* Computer architecture
 
-[Computer Architecture](https://en.wikipedia.org/wiki/Computer_architecture)
-
-[Computer Networks](https://en.wikipedia.org/wiki/Computer_network)
+* Computer networks
 
 ***
 
