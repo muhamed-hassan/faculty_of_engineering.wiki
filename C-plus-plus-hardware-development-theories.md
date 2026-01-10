@@ -1,30 +1,26 @@
-# Theories:
+* Computing
 
-[Computing](https://en.wikipedia.org/wiki/Computing)
+* C++ programming language
 
-[C++ Programming Language](https://en.wikipedia.org/wiki/C%2B%2B)
+* Operating systems [Linux]
 
-[Operating Systems](https://en.wikipedia.org/wiki/Operating_system)
+* Data structures and algorithms
 
-[Data Structures and Algorithms](https://en.wikipedia.org/wiki/Algorithms_%2B_Data_Structures_%3D_Programs)
+* Software development
 
-[Software development](https://en.wikipedia.org/wiki/Software_development)
+* Information technology benefits and usages in our lives
 
-[Information technology benefits and usages in our lifes](https://en.wikipedia.org/wiki/Information_technology)
+* Software debugging
 
-[Software Debugging](https://en.wikipedia.org/wiki/Debugging)
+* Code review
 
-[Code Review](https://github.com/muhamed-hassan/code_review_guideline)
+* Discrete mathematics
 
-[Discrete Mathematics](https://en.wikipedia.org/wiki/Discrete_mathematics)
+* Computer architecture
 
-[Computer Architecture](https://en.wikipedia.org/wiki/Computer_architecture)
+* Digital circuits
 
-Digital circuits
-
-[Computer Networks](https://en.wikipedia.org/wiki/Computer_network)
-
-[Software Deployment](https://en.wikipedia.org/wiki/Software_deployment)
+* Computer networks
 
 ***
 
