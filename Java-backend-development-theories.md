@@ -1,47 +1,43 @@
-# Theories:
+* Computing
 
-[Computing](https://en.wikipedia.org/wiki/Computing)
+* Java programming language
 
-[Java Programming Language](https://en.wikipedia.org/wiki/Java_(programming_language))
+* Operating systems [Linux]
 
-[Java purpose in action](https://github.com/muhamed-hassan/safe_planet/wiki/Java-purpose-in-action)
+* Enterprise information systems
 
-[Operating Systems](https://en.wikipedia.org/wiki/Operating_system)
+* Data structures and algorithms
 
-[Linux](https://en.wikipedia.org/wiki/Linux)
+* Software development
 
-[Enterprise Information Systems](https://en.wikipedia.org/wiki/Enterprise_information_system)
+* Information technology benefits and usages in our lives
 
-[Data Structures and Algorithms](https://en.wikipedia.org/wiki/Algorithms_%2B_Data_Structures_%3D_Programs)
+* Relational database systems
 
-[Software development](https://en.wikipedia.org/wiki/Software_development)
+* Distributed computing
 
-[Information technology benefits and usages in our lifes](https://en.wikipedia.org/wiki/Information_technology)
+* Software debugging
 
-[Database Systems](https://en.wikipedia.org/wiki/Database)
+* Code review
 
-[Distributed Computing](https://en.wikipedia.org/wiki/Distributed_computing)
+* Discrete mathematics
 
-[Software Debugging](https://en.wikipedia.org/wiki/Debugging)
+* Information security
 
-[Code Review](https://github.com/muhamed-hassan/code_review_guideline)
+* Computer networks
 
-[Discrete Mathematics](https://en.wikipedia.org/wiki/Discrete_mathematics)
+* Information privacy and confidentiality
 
-[Information Security](https://en.wikipedia.org/wiki/Information_security)
+* Software architecture
 
-[Computer Architecture](https://en.wikipedia.org/wiki/Computer_architecture)
+* Web service
+  - REST
+  - HTTP
+  - MIME types
+  - JSON
+  - URL
 
-[Computer Networks](https://en.wikipedia.org/wiki/Computer_network)
-
-[Information Privacy](https://en.wikipedia.org/wiki/Information_privacy)
-* [Confidentiality](https://en.wikipedia.org/wiki/Confidentiality)
-
-[Software Architecture](https://en.wikipedia.org/wiki/Software_architecture)
-
-[Web basics](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/Web-basics)
-
-Overview about [development framework](https://en.wikipedia.org/wiki/Spring_Framework) during the last year plus team-exercises about its usage in work environment
+* Overview about Spring framework during the last year plus team-exercises about its usage in work environment
 
 ***
 
