@@ -1,46 +1,47 @@
-# Theories:
+* Computing
 
-[Computing](https://en.wikipedia.org/wiki/Computing)
+* JavaScript programming language
 
-[JavaScript Programming Language](https://en.wikipedia.org/wiki/JavaScript)
+* Web-frontend development
+  - HTML
+  - CSS
 
-[Web Frontend Development](https://en.wikipedia.org/wiki/Front-end_web_development)
-* [HTML](https://en.wikipedia.org/wiki/HTML)
-* [CSS](https://en.wikipedia.org/wiki/CSS)
+* Operating systems [Linux]
 
-[Operating Systems](https://en.wikipedia.org/wiki/Operating_system)
+* Enterprise information systems
 
-[Enterprise Information Systems](https://en.wikipedia.org/wiki/Enterprise_information_system)
+* Data structures and algorithms
 
-[Data Structures and Algorithms](https://en.wikipedia.org/wiki/Algorithms_%2B_Data_Structures_%3D_Programs)
+* Software development
 
-[Software development](https://en.wikipedia.org/wiki/Software_development)
+* Information technology benefits and usages in our lives
 
-[Information technology benefits and usages in our lifes](https://en.wikipedia.org/wiki/Information_technology)
+* Software debugging
 
-[Software Debugging](https://en.wikipedia.org/wiki/Debugging)
+* Code review
 
-[Code Review](https://github.com/muhamed-hassan/code_review_guideline)
+* Discrete mathematics
 
-[Discrete Mathematics](https://en.wikipedia.org/wiki/Discrete_mathematics)
+* Information security
 
-[Information Security](https://en.wikipedia.org/wiki/Information_security)
+* Computer networks
 
-[Computer Networks](https://en.wikipedia.org/wiki/Computer_network)
+* Information privacy and confidentiality
 
-[Information Privacy](https://en.wikipedia.org/wiki/Information_privacy)
-* [Confidentiality](https://en.wikipedia.org/wiki/Confidentiality)
+* Software architecture
 
-[Software Architecture](https://en.wikipedia.org/wiki/Software_architecture)
+* Web service
+  - REST
+  - HTTP
+  - MIME types
+  - JSON
+  - URL
 
-[Web basics](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/Web-basics)
+* User interface design
+  - User experience design
+  - Colors in digital form
 
-[User interface design](https://en.wikipedia.org/wiki/User_interface_design)
-* [User experience design](https://en.wikipedia.org/wiki/User_experience_design)
-* [Software localization](https://en.wikipedia.org/wiki/Internationalization_and_localization)
-* [Colors in digital form](https://en.wikipedia.org/wiki/Color_theory)
-
-Overview about [development framework](https://en.wikipedia.org/wiki/React_(software)) during the last year plus team-exercises about its usage in work environment 
+* Overview about React framework during the last year plus team-exercises about its usage in work environment 
 
 ***
 
