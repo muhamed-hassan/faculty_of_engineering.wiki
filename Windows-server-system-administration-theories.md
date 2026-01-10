@@ -1,27 +1,20 @@
-# Theories:
+* Computing
 
-[Computing](https://en.wikipedia.org/wiki/Computing)
+* Operating systems [Windows]
 
-[Operating Systems](https://en.wikipedia.org/wiki/Operating_system)
+* Information technology benefits and usages in our lives
 
-Windows OS
-* [Desktop version](https://en.wikipedia.org/wiki/Microsoft_Windows)
-* [Server version](https://en.wikipedia.org/wiki/Windows_Server)
+* Discrete mathematics
 
-[Information technology benefits and usages in our lifes](https://en.wikipedia.org/wiki/Information_technology)
+* Information security
 
-[Discrete Mathematics](https://en.wikipedia.org/wiki/Discrete_mathematics)
+* Computer networks
 
-[Information Security](https://en.wikipedia.org/wiki/Information_security)
+* Information privacy and confidentiality
 
-[Computer Networks](https://en.wikipedia.org/wiki/Computer_network)
+* System administration
 
-[Information Privacy](https://en.wikipedia.org/wiki/Information_privacy)
-* [Confidentiality](https://en.wikipedia.org/wiki/Confidentiality)
-
-System administration from Windows-OS POV
-
-[Software deployment from Windows-OS POV](https://en.wikipedia.org/wiki/Software_deployment)
+* Software deployment
 
 ***
 
