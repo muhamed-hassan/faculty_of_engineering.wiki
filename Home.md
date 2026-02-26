@@ -6,7 +6,7 @@
 
 Faculty of computer science and faculty of science shall not exist ☠ ❌. The graduates of **`secondary school`** shall enroll to faculty of engineering if they chose to do that after having a **`pass score`** at minimum ✅ 🌍. The subjects of physics, chemistry and biology are already been taught within the secondary education phase ✅ 🌍. The current global misery ❌ happened because of the terrorists of countryside ☠.
 
-There is no verified stable reliable 😻 🤐 🤓 😎 🤡 👩‍💼 👨‍💼 💋 💟 computer science department over the planet 🌍 till now.
+There is no verified stable reliable 😻 🤐 🤓 😎 🤡 👩‍💼 👨‍💼 💋 💟 computer science department 🔞 🎉 🍼 🧸 🎠 🙊 🙉 🙈 over the planet 🌍 till now.
 
 ***
 
