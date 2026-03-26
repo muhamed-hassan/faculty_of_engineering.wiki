@@ -14,10 +14,6 @@
 
 ![91pHmxz7rQL _AC_SL1500_](https://github.com/user-attachments/assets/e8a18406-3f1d-420a-b3ff-ebdfd6566060)
 
-![258-2588309_building-engineering](https://github.com/user-attachments/assets/c07564c2-4610-4bc6-adf0-96d8755310d7)
-
-![675c1c0b154206ebe08d2464_667d428367300e5191938516_redlining-body-3](https://github.com/user-attachments/assets/935a391e-6c72-4b3e-b9fd-116ee0e90762)
-
 ![711E-1W75iL _AC_SL1500_](https://github.com/user-attachments/assets/15e9d513-65d0-4cf1-814e-978fa531a7fb)
 
 ![3947cdea-e1ae-4a9c-9de4-6485570be95e_1600x900](https://github.com/user-attachments/assets/38dee343-4fb5-4983-9d1a-f3b42f60013f)
@@ -30,15 +26,11 @@
 
 ![1162434-technology-PCB-electronics-circuit-boards-screenshot-gadget-personal-computer-hardware-electronic-device-microcontroller-motherboard-electronic-engineering](https://github.com/user-attachments/assets/7efae69a-00cc-45ca-8153-f84a137eae33)
 
-![1615863](https://github.com/user-attachments/assets/50515611-246b-4c48-93d0-02bac88a606d)
-
 ![69390937-civil-engineering-wallpapers](https://github.com/user-attachments/assets/6a34f6f7-e257-412e-9c51-264cb772e480)
 
 ![1720172130819](https://github.com/user-attachments/assets/c503c7bb-5f3e-4171-bab5-53f8d2cc6944)
 
 ![Aermotor-Em285-Automotive-Electric-Circuit-Tester-Car-Electrical-Sys](https://github.com/user-attachments/assets/ee429afa-7cea-464f-aa8b-77441930b54d)
-
-![civil-engineering-background-yslw7d3oel5m2qfp](https://github.com/user-attachments/assets/2187bc49-cded-4697-9283-48178aef150a)
 
 ![drafting-engineering](https://github.com/user-attachments/assets/b143a667-e03d-4996-9a54-f50a101c95ac)
 
