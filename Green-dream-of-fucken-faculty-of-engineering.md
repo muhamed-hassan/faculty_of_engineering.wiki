@@ -87,3 +87,8 @@
 ![iStock-1169375856](https://github.com/user-attachments/assets/3f828433-0ae3-4c11-8342-c218f58a4409)
 
 ![Renewable-energy-H2](https://github.com/user-attachments/assets/34915e90-c74e-4d5e-a300-2f08e7e76723)
+
+![GettyImages-1176976078-1](https://github.com/user-attachments/assets/24331928-b8a9-4d3e-9d5a-a4e20ec221d6)
+
+![Taking-AI-from-proof-of-concept-to-a-fully-operational-wastewater-plant-H](https://github.com/user-attachments/assets/bf27f0df-f6af-4a69-abd3-e78b86a12618)
+
